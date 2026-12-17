@@ -1,6 +1,6 @@
 # Tasks
 
-- [ ] **T1: Seed dataset and domain types** (Refs: R1, R2, R3, R5, R6, R10–R15; Lifecycle, Decisions)
+- [x] **T1: Seed dataset and domain types** (Refs: R1, R2, R3, R5, R6, R10–R15; Lifecycle, Decisions)
   - Done when: Domain types for animals, species, age groups, animal statuses, adoption requests, and request statuses exist along with a 12–15 item JSON dataset of cats, dogs, and other animals.
 - [ ] **T2: State store and lifecycle transitions** (Refs: R6, R7, R8, R9, R10, R11, R12, R13, R15; Lifecycle, Decisions, N2)
   - Done when: State logic supports creating validated adoption requests, approving/rejecting/revoking requests, marking animals adopted, enforcing allowed status transitions, and persisting state across reloads.
