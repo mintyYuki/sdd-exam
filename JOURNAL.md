@@ -14,3 +14,13 @@
 - Task/Phase: T3, T4 (`src/components/CatalogView.tsx`, `src/components/AnimalDetailsView.tsx`, `src/App.tsx`, `specs/tasks.md`).
 - What happened: Built the catalog screen with combined species and age-group filters and the animal details screen with validation for required fields, >=30-character reason, and blocking requests when animal status is `reserved` or `adopted`.
 - Rule/Spec takeaway: Keep form validation aligned with spec error cases (`R6`, `R7`, `R8`) and persist updates immediately.
+
+## Entry 4 — Visitor request history and staff mode toggle (T5)
+- Task/Phase: T5 (`src/components/MyRequestsView.tsx`, `src/App.tsx`, `specs/tasks.md`).
+- What happened: Added the visitor requests screen showing submitted applications and statuses, plus a passwordless staff mode toggle in the header.
+- Rule/Spec takeaway: Ensure staff mode toggle state is persisted and switches cleanly without authentication prompts (`R14`, `R15`).
+
+## Entry 5 — Staff moderation and animal adoption transitions (T6)
+- Task/Phase: T6 (`src/components/StaffModeView.tsx`, `src/App.tsx`, `specs/tasks.md`).
+- What happened: Implemented staff actions to approve, reject, revoke approval, and mark reserved animals as adopted while rendering controls only when lifecycle conditions are met.
+- Rule/Spec takeaway: Keep UI action buttons strictly gated by allowed state transitions so invalid moves cannot be triggered (`R10`–`R13`, Lifecycle).
