@@ -1,0 +1,132 @@
+[
+  {
+    "id": "animal-1",
+    "name": "Mochi",
+    "species": "cat",
+    "ageYears": 0.5,
+    "sex": "female",
+    "photoUrl": "https://placehold.co/600x400?text=Mochi",
+    "description": "Playful kitten who enjoys climbing cat trees and chasing soft balls.",
+    "status": "available"
+  },
+  {
+    "id": "animal-2",
+    "name": "Rex",
+    "species": "dog",
+    "ageYears": 2,
+    "sex": "male",
+    "photoUrl": "https://placehold.co/600x400?text=Rex",
+    "description": "Energetic young dog that walks well on a leash and loves morning runs.",
+    "status": "available"
+  },
+  {
+    "id": "animal-3",
+    "name": "Luna",
+    "species": "cat",
+    "ageYears": 3,
+    "sex": "female",
+    "photoUrl": "https://placehold.co/600x400?text=Luna",
+    "description": "Calm indoor cat that prefers quiet rooms and gentle head scratches.",
+    "status": "available"
+  },
+  {
+    "id": "animal-4",
+    "name": "Barnaby",
+    "species": "dog",
+    "ageYears": 6,
+    "sex": "male",
+    "photoUrl": "https://placehold.co/600x400?text=Barnaby",
+    "description": "Steady senior dog with a gentle temperament suited for calm households.",
+    "status": "available"
+  },
+  {
+    "id": "animal-5",
+    "name": "Pip",
+    "species": "other",
+    "ageYears": 1,
+    "sex": "male",
+    "photoUrl": "https://placehold.co/600x400?text=Pip",
+    "description": "Curious dwarf rabbit that likes leafy greens and supervised floor time.",
+    "status": "available"
+  },
+  {
+    "id": "animal-6",
+    "name": "Nori",
+    "species": "cat",
+    "ageYears": 1,
+    "sex": "male",
+    "photoUrl": "https://placehold.co/600x400?text=Nori",
+    "description": "Curious tabby at the one-year mark who greets visitors near the door.",
+    "status": "available"
+  },
+  {
+    "id": "animal-7",
+    "name": "Kira",
+    "species": "dog",
+    "ageYears": 5,
+    "sex": "female",
+    "photoUrl": "https://placehold.co/600x400?text=Kira",
+    "description": "Attentive five-year-old shepherd mix comfortable with basic commands.",
+    "status": "available"
+  },
+  {
+    "id": "animal-8",
+    "name": "Ollie",
+    "species": "dog",
+    "ageYears": 0.75,
+    "sex": "male",
+    "photoUrl": "https://placehold.co/600x400?text=Ollie",
+    "description": "Bouncy puppy still learning house manners and basic obedience cues.",
+    "status": "available"
+  },
+  {
+    "id": "animal-9",
+    "name": "Cleo",
+    "species": "cat",
+    "ageYears": 7,
+    "sex": "female",
+    "photoUrl": "https://placehold.co/600x400?text=Cleo",
+    "description": "Affectionate senior cat that naps by sunny windows most of the afternoon.",
+    "status": "available"
+  },
+  {
+    "id": "animal-10",
+    "name": "Toby",
+    "species": "other",
+    "ageYears": 2,
+    "sex": "male",
+    "photoUrl": "https://placehold.co/600x400?text=Toby",
+    "description": "Vocal guinea pig that whistles at snack time and enjoys cozy fleece hides.",
+    "status": "available"
+  },
+  {
+    "id": "animal-11",
+    "name": "Mila",
+    "species": "cat",
+    "ageYears": 4,
+    "sex": "female",
+    "photoUrl": "https://placehold.co/600x400?text=Mila",
+    "description": "Independent tortoiseshell cat that warms up quickly once given space.",
+    "status": "available"
+  },
+  {
+    "id": "animal-12",
+    "name": "Bruno",
+    "species": "dog",
+    "ageYears": 3,
+    "sex": "male",
+    "photoUrl": "https://placehold.co/600x400?text=Bruno",
+    "description": "Friendly medium-sized dog that enjoys fetch and weekend park walks.",
+    "status": "available"
+  },
+  {
+    "id": "animal-13",
+    "name": "Zuzu",
+    "species": "other",
+    "ageYears": 0.5,
+    "sex": "female",
+    "photoUrl": "https://placehold.co/600x400?text=Zuzu",
+    "description": "Active young chinchilla needing dust baths and multi-level cage space.",
+    "status": "available"
+  }
+]
